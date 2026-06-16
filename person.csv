@@ -1,0 +1,15 @@
+person_id,full_name,age_years,gender,life_stage
+101,Aarav Mehta,8,Male,Child
+102,Sneha Rao,15,Female,Adolescent
+103,Rohan Desai,25,Male,Adult - Sedentary
+104,Rohan Desai,25,Male,Adult - Moderate
+105,Priya Iyer,32,Female,Adult - Sedentary
+106,Kavita Joshi,28,Female,Pregnancy - T2
+107,Meena Pillai,65,Female,Elderly
+108,Arun Kumar,62,Male,Elderly
+109,Divya Shah,14,Female,Adolescent
+110,Kiran Patil,5,Male,Child
+111,Anjali Bose,22,Female,Adult - Heavy
+112,Suresh Nambiar,40,Male,Adult - Moderate
+113,Lakshmi Venkat,6,Female,Child
+114,Ravi Tiwari,18,Male,Adolescent
